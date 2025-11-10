@@ -5,3 +5,22 @@ h1 {
     font-size: 46px;
     line-height: 40px;
 }
+
+/* Homepage Slider Title Harmonization */
+section.cover.fullscreen.image-slider.slider-all-controls.controls-inside.parallax.dark .flexslider .slides li h1,
+section.cover.fullscreen.image-slider.slider-all-controls.controls-inside.parallax.dark .flexslider .slides li h2 {
+    font-size: 22px !important;
+    line-height: 26px !important;
+    font-weight: 600 !important;
+    margin-bottom: 20px !important;
+}
+
+section.cover.fullscreen.image-slider.slider-all-controls.controls-inside.parallax.dark .flexslider .slides li h2.uppercase,
+section.cover.fullscreen.image-slider.slider-all-controls.controls-inside.parallax.dark .flexslider .slides li h3.uppercase {
+    font-size: 28px !important;
+    line-height: 32px !important;
+    font-weight: 400 !important;
+    margin-bottom: 16px !important;
+}
+
+/* Force browser cache refresh with timestamp comment: 2025-01-10-16:28 */

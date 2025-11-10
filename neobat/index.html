@@ -44,6 +44,105 @@
 
         
         
+        <!-- Homepage Slider Font Harmonization -->
+        <style>
+        /* HARMONIZED TYPOGRAPHY SCALE - Override theme defaults */
+        
+        /* Base H1 - Make smaller than theme default */
+        h1 {
+            font-size: 28px !important;
+            line-height: 34px !important;
+            font-weight: 600 !important;
+        }
+        
+        /* H2 - Medium size */
+        h2 {
+            font-size: 24px !important;
+            line-height: 30px !important;
+            font-weight: 500 !important;
+        }
+        
+        /* H3 - Standard size */
+        h3 {
+            font-size: 18px !important;
+            line-height: 24px !important;
+            font-weight: 400 !important;
+        }
+        
+        /* H4 - Smaller */
+        h4 {
+            font-size: 16px !important;
+            line-height: 22px !important;
+            font-weight: 400 !important;
+        }
+        
+        /* H5 & H6 - Smallest */
+        h5, h6 {
+            font-size: 14px !important;
+            line-height: 20px !important;
+            font-weight: 400 !important;
+        }
+        
+        /* SLIDER SPECIFIC OVERRIDES */
+        .flexslider .slides li h1,
+        .flexslider .slides li h2.mb40,
+        .flexslider .slides li h2:not(.uppercase) {
+            font-size: 20px !important;
+            line-height: 26px !important;
+            font-weight: 600 !important;
+            margin-bottom: 16px !important;
+        }
+        
+        .flexslider .slides li h2.uppercase,
+        .flexslider .slides li h3.uppercase {
+            font-size: 24px !important;
+            line-height: 30px !important;
+            font-weight: 400 !important;
+            margin-bottom: 12px !important;
+        }
+        
+        /* Override any remaining large fonts */
+        .h1 { font-size: 28px !important; line-height: 34px !important; }
+        .h2 { font-size: 24px !important; line-height: 30px !important; }
+        .h3 { font-size: 18px !important; line-height: 24px !important; }
+        .h4 { font-size: 16px !important; line-height: 22px !important; }
+        .h5, .h6 { font-size: 14px !important; line-height: 20px !important; }
+        
+        /* Ensure all uppercase sections are reasonable */
+        .uppercase {
+            font-size: 16px !important;
+            line-height: 22px !important;
+            letter-spacing: 1px !important;
+        }
+        
+        /* Body text consistency */
+        p, .lead {
+            font-size: 14px !important;
+            line-height: 22px !important;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 { font-size: 24px !important; line-height: 30px !important; }
+            h2 { font-size: 20px !important; line-height: 26px !important; }
+            h3 { font-size: 16px !important; line-height: 22px !important; }
+            h4 { font-size: 14px !important; line-height: 20px !important; }
+            h5, h6 { font-size: 13px !important; line-height: 18px !important; }
+            
+            .flexslider .slides li h1,
+            .flexslider .slides li h2 {
+                font-size: 18px !important;
+                line-height: 24px !important;
+            }
+            
+            .flexslider .slides li h2.uppercase,
+            .flexslider .slides li h3.uppercase {
+                font-size: 20px !important;
+                line-height: 26px !important;
+            }
+        }
+        </style>
+        
         <!-- Structured Data - Schema.org LocalBusiness -->
         <script type="application/ld+json">
         {
