@@ -1,0 +1,39 @@
+# Robots.txt pour neobat-design.com
+# Construction bois, surélévation, extension et rénovation en Île-de-France
+
+User-agent: *
+Allow: /
+
+# Autoriser l'accès aux ressources importantes
+Allow: /img/
+Allow: /css/
+Allow: /js/
+Allow: /fonts/
+
+# Bloquer l'accès aux fichiers administratifs
+Disallow: /mail/
+Disallow: /.htaccess
+Disallow: /*?*
+
+# Autoriser l'accès aux réalisations VR
+Allow: /VR/
+
+# Bloquer les fichiers temporaires et de développement
+Disallow: *.tmp
+Disallow: *.log
+
+# Localisation du sitemap
+Sitemap: https://neobat-design.com/sitemap.xml
+
+# Spécifications pour les moteurs de recherche principaux
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Limite de fréquence pour éviter la surcharge serveur
+Crawl-delay: 1
